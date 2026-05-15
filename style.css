@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #3C096C;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* === ONDAS + HERO: bloco unificado com gradiente contínuo === */
+.wave-top {
+    line-height: 0;
+    background: linear-gradient(to bottom, #3C096C 0%, #7B2CBF 100%);
+}
+.wave-top svg {
+    display: block;
+    width: 100%;
+    height: 100px;
+    /* onda é #3b0070, o fundo atrás (body) também é #3b0070 → fusão perfeita */
+}
+
+.hero {
+    background: linear-gradient(to bottom, #7B2CBF 0%, #9D4EDD 50%, #7B2CBF 100%);
+    color: white;
+    text-align: center;
+    padding: 80px 20px 70px;
+}
+
+.wave-bottom {
+    line-height: 0;
+    background: #f4ede4;
+}
+.wave-bottom svg {
+    display: block;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to bottom, #7B2CBF 0%, #3C096C 100%);
+}
+
+/* === HERO ELEMENTOS === */
+.hero h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 4.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    opacity: 0.92;
+}
+
+.destaque {
+    background: #9B1D2E;
+    color: white;
+    padding: 12px 30px;
+    display: inline-block;
+    font-size: 1.3rem;
+    margin: 20px 0;
+    border-radius: 6px;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #7a1fbd;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    margin-top: 30px;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* === CARTILHA === */
+.papel-container {
+    background: #f4ede4;
+    padding: 60px 15px;
+}
+
+.papel {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fffef7;
+    padding: 60px 40px;
+    border: 12px solid #5A189A;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Oswald', sans-serif;
+    color: #5A189A;
+    font-size: 2.2rem;
+    margin: 35px 0 15px;
+    border-bottom: 4px solid #9B1D2E;
+    padding-bottom: 8px;
+}
+
+p, li {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+}
+
+.destaque-lei {
+    background: #9B1D2E;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    margin: 20px 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Listas centralizadas */
+.dados, .sinais {
+    list-style: none;
+    display: inline-block;
+    text-align: left;
+    width: 100%;
+    max-width: 600px;
+}
+
+.dados li, .sinais li {
+    background: #f8f1e3;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-left: 6px solid #5A189A;
+}
+
+/* Final */
+.final {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.frase-final {
+    font-size: 1.5rem;
+    background: #5A189A;
+    color: white;
+    padding: 35px;
+    border-radius: 8px;
+    font-family: 'Oswald', sans-serif;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+    background: #3C096C;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 3.2rem; }
+    .papel { padding: 40px 25px; }
+    .wave-top svg,
+    .wave-bottom svg { height: 60px; }
+}
